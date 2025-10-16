@@ -34,7 +34,7 @@ class CompanyController extends Controller
             "name" => "required|max:50",
             "email" => "required|email",
             "phone" => "required|digits:10",
-            "logo" => "required|image|mimes:jpg,png,jpeg,avif|max:1024"
+            "logo" => "required|image|mimes:jpg,png,jpeg,avif"
         ]);
 
         $company = new Company();

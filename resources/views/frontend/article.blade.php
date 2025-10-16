@@ -34,7 +34,7 @@
                         data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
                         <blockquote cite="https://www.facebook.com/profile.php?id=61579252845660"
                             class="fb-xfbml-parse-ignore"><a
-                                href="https://www.facebook.com/profile.php?id=61579252845660">SudamHub</a></blockquote>
+                                href="https://www.facebook.com/profile.php?id=61579252845660">kritish hub</a></blockquote>
                     </div>
                 </div>
             </div>
